@@ -1,7 +1,7 @@
 {
     id: 870826,
     name: "个人规则",
-    version: 79,
+    version: 80,
     author: "❤️",
     checkUpdateUrl: "https://gh-proxy.org/https://raw.githubusercontent.com/tellyang/GKD_Sub/refs/heads/main/Custom.json5",
     categories: [
@@ -482,6 +482,8 @@
                                 "https://i.gkd.li/snapshot/1790072625590",
                                 "https://i.gkd.li/snapshot/1791824208841",
                                 "https://i.gkd.li/i/29935121",
+                                "https://i.gkd.li/snapshot/1797186324030",
+                                "https://i.gkd.li/snapshot/1797186338809",
                             ],
                             actionDelay: 500,
                             resetMatch: "activity",
@@ -490,9 +492,9 @@
                                 'TextView[text="剧情简介"][visibleToUser=true]',
                                 'TextView[text^="剧评"][visibleToUser=true]',
                             ],
-                            matches: [
-                                'TextView[text="选集"][visibleToUser=false]',
-                                "ViewGroup[visibleToUser=true][childCount=0][index=0]",
+                            anyMatches: [
+                                "ViewGroup[visibleToUser=true][childCount=0][index=0][width=60][height=60]",
+                                "ImageView[visibleToUser=true][childCount=0][index=2][width=40][height=40]",
                             ],
                         },
                         {
@@ -500,7 +502,7 @@
                             name: "②点击不敢兴趣/广告太多",
                             preKeys: [1],
                             matches: [
-                                'TextView[text="不喜欢该游戏" || text="减少重复出现"][visibleToUser=true]',
+                                'TextView[text="不喜欢该游戏" || text="减少重复出现" || text="广告密集"][visibleToUser=true]',
                             ],
                         },
                     ],
